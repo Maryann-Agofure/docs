@@ -14,21 +14,39 @@
         "tab": "Documentation",
         "groups": [
           {
-            "group": "About RecoveryHub",
+            "group": "Get started",
             "pages": [
               "What is RecoveryHub?",
               "Architecture"
             ]
           },
           {
-            "group": "Getting started",
+            "group": "Integration",
             "pages": [
-              "Set up your first container",
-              "Secure your container"
+              {
+                "group": "Slack",
+                "pages": []
+              },
+              {
+                "group": "Salesforce",
+                "pages": []
+              },
+              {
+                "group": "AWS",
+                "pages": []
+              },
+              {
+                "group": "Hubspot",
+                "pages": []
+              },
+              {
+                "group": "Stripe",
+                "pages": []
+              }
             ]
           },
           {
-            "group": "Customization",
+            "group": "Agents and MCP",
             "pages": [
               "essentials/settings",
               "essentials/navigation"
@@ -36,15 +54,10 @@
           },
           {
             "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
+            "pages": []
           },
           {
-            "group": "AI tools",
+            "group": "Troubleshooting",
             "pages": [
               "ai-tools/cursor",
               "ai-tools/claude-code",
@@ -74,7 +87,13 @@
         ]
       },
       {
-        "tab": "Blog"
+        "tab": "Blog",
+        "groups": [
+          {
+            "group": "Case studies",
+            "pages": []
+          }
+        ]
       }
     ],
     "global": {
@@ -136,5 +155,14 @@
       "dark": "#14111F"
     },
     "decoration": "windows"
+  },
+  "search": {
+    "prompt": "Ask me anything.."
+  },
+  "seo": {
+    "organization": {
+      "name": "Puhler",
+      "legalName": "Puhler, Inc"
+    }
   }
 }
