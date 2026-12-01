@@ -153,8 +153,7 @@
     "color": {
       "light": "#FAF8FF",
       "dark": "#14111F"
-    },
-    "decoration": "windows"
+    }
   },
   "search": {
     "prompt": "Ask me anything.."
