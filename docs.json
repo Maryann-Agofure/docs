@@ -72,6 +72,9 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Blog"
       }
     ],
     "global": {
@@ -97,7 +100,7 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:maryannagofure@gmail.com"
       }
     ],
     "primary": {
@@ -131,6 +134,7 @@
     "color": {
       "light": "#FAF8FF",
       "dark": "#14111F"
-    }
+    },
+    "decoration": "windows"
   }
 }
